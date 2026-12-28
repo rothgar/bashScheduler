@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **bashScheduler has moved to Tangled: <https://tangled.org/justingarrison.com/bashScheduler>**
+>
+> This GitHub copy is archived.
+
 ![](img/banner.png)
 
 Kubernetes bash scheduler
@@ -21,7 +26,7 @@ kind create cluster
 Create pods that use the custom scheduler.
 
 ```
-kubectl apply -f https://raw.githubusercontent.com/rothgar/bashScheduler/main/nginx.deploy.yaml
+kubectl apply -f https://tangled.org/justingarrison.com/bashScheduler/raw/main/nginx.deploy.yaml
 ```
 
 You should see nginx pods with Pending status
@@ -43,7 +48,7 @@ Starting to serve on 127.0.0.1:8001
 Now in a new terminal run
 
 ```
-curl -sL https://raw.githubusercontent.com/rothgar/bashScheduler/main/scheduler.sh | bash
+curl -sL https://tangled.org/justingarrison.com/bashScheduler/raw/main/scheduler.sh | bash
 ```
 
 You should see similar output to
